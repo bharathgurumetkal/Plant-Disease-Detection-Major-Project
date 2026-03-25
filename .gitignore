@@ -1,0 +1,7 @@
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+.env
+backend/uploads/
+backend/uploads/heatmaps/
